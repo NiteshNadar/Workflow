@@ -1,0 +1,80 @@
+{
+  "title": "Why Loneliness Hurts",
+  "voice": "ElevenLabs Sarah",
+  "duration": 60,
+  "music": "data/room-score.wav",
+  "lines": [
+    {
+      "text": "At eleven forty-seven, Maya's apartment grew a mile.",
+      "caps": "AT ELEVEN | *FORTY-SEVEN, | MAYA'S *APARTMENT | GREW A *MILE.",
+      "start": 0.2,
+      "end": 4.05
+    },
+    {
+      "text": "She could still see the empty chair. It just kept getting farther away.",
+      "caps": "SHE COULD | STILL *SEE | THE EMPTY *CHAIR. | IT JUST KEPT | GETTING *FARTHER AWAY.",
+      "start": 4.3,
+      "end": 9.85
+    },
+    {
+      "text": "Her phone lit up. Three hundred people could see her dinner.",
+      "caps": "HER PHONE *LIT UP. | THREE HUNDRED *PEOPLE | COULD SEE | HER *DINNER.",
+      "start": 10.1,
+      "end": 14.25
+    },
+    {
+      "text": "She couldn't think of one person to eat it with.",
+      "caps": "SHE COULDN'T THINK | OF *ONE PERSON | TO EAT IT *WITH.",
+      "start": 14.5,
+      "end": 17.95
+    },
+    {
+      "text": "That's the ache of loneliness. You feel a gap between the connection you have and the connection you need.",
+      "caps": "THAT'S THE *ACHE | OF *LONELINESS. | YOU FEEL A *GAP | BETWEEN THE CONNECTION | YOU *HAVE | AND THE CONNECTION | YOU *NEED.",
+      "start": 18.2,
+      "end": 26.55
+    },
+    {
+      "text": "When that gap sticks around, even little stresses can feel heavier.",
+      "caps": "WHEN THAT *GAP | STICKS AROUND, | EVEN LITTLE *STRESSES | CAN FEEL *HEAVIER.",
+      "start": 26.8,
+      "end": 31.05
+    },
+    {
+      "text": "And reaching out can feel like one more thing you might get wrong.",
+      "caps": "AND REACHING *OUT | CAN FEEL LIKE | ONE MORE *THING | YOU MIGHT GET *WRONG.",
+      "start": 31.3,
+      "end": 35.75
+    },
+    {
+      "text": "Maya types, 'I'm fine.' The room stretches again.",
+      "caps": "MAYA *TYPES, | I'M *FINE. | THE ROOM | STRETCHES *AGAIN.",
+      "start": 36,
+      "end": 40.15
+    },
+    {
+      "text": "Then she deletes it.",
+      "caps": "THEN SHE | *DELETES IT.",
+      "start": 40.4,
+      "end": 42.35
+    },
+    {
+      "text": "She sends, 'Can you stay on the phone while I eat?'",
+      "caps": "SHE *SENDS, | CAN YOU *STAY | ON THE *PHONE | WHILE I *EAT?",
+      "start": 42.6,
+      "end": 48.75
+    },
+    {
+      "text": "Her friend says, 'Only if I can eat too.'",
+      "caps": "HER FRIEND *SAYS, | ONLY IF I | CAN *EAT TOO.",
+      "start": 49,
+      "end": 53.75
+    },
+    {
+      "text": "The chair stays empty. The room feels smaller.",
+      "caps": "THE CHAIR | STAYS *EMPTY. | THE ROOM | FEELS *SMALLER.",
+      "start": 54,
+      "end": 58.95
+    }
+  ]
+}

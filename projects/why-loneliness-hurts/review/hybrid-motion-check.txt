@@ -1,0 +1,12 @@
+C:\Users\nites\OneDrive\Desktop\short video workflow\projects\why-loneliness-hurts\renders\why-loneliness-hurts-3d-preview.mp4 1799 frames
+PASS  anything moving %                99.78   (target >= 95)
+PASS  local (non-camera) moving %      99.67   (target >= 91)
+PASS  dead frames %                     0.22   (target <= 4.5)
+PASS  longest dead stretch s            0.03   (target <= 0.7)
+PASS  avg moving area %                31.15   (target >= 30)
+PASS  composition change every s        2.14   (target <= 2.2)
+PASS  hard cuts                         0.00   (target <= 2)
+ok    camera roll frames %             59.26   (advisory >= 25)
+ok    pull-back frames %               20.68   (advisory >= 14)
+
+RESULT: PASS

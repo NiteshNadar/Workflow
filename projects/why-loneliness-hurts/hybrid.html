@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Loneliness Hurts</title>
+<style>
+@font-face { font-family: Inter; font-weight: 900; src: url('fonts/Inter-Black.otf'); }
+html, body { margin: 0; height: 100%; background: #121023; }
+body { display: grid; place-items: center; }
+canvas { display: block; max-width: 100%; max-height: 100vh; object-fit: contain; }
+button { position: absolute; border: 0; border-radius: 5px; padding: 14px 24px; background: #ffe7b6; color: #21182a; font: 900 16px Inter, sans-serif; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<button id="play" hidden>Play film</button>
+<script type="module" src="src/hybrid.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+duration 60.00 s
+S01     0.00 →   2.41  (2.41 s)  Lock screen, the apartment at 11:47
+S02     2.41 →   4.30  (1.89 s)  Pull back as the far end starts moving
+S03     4.30 →   6.79  (2.49 s)  The empty chair begins to slide
+S04     6.79 →   8.77  (1.97 s)  Track the retreating chair
+S05     8.77 →  10.10  (1.33 s)  The table opens into a long corridor
+S06    10.10 →  12.17  (2.07 s)  Back to the lit phone
+S07    12.17 →  14.50  (2.33 s)  Three hundred views
+S08    14.50 →  16.61  (2.11 s)  Foreground dinner, Maya in the background
+S09    16.61 →  18.20  (1.59 s)  Hold on Maya looking past her plate
+S10    18.20 →  20.78  (2.58 s)  One small figure in the growing apartment
+S11    20.78 →  23.19  (2.41 s)  Overhead view of both sides of the gap
+S12    23.19 →  25.08  (1.89 s)  The city lights beyond the window
+S13    25.08 →  26.80  (1.72 s)  Return to the unoccupied chair
+S14    26.80 →  28.69  (1.89 s)  A low view makes the table weigh on Maya
+S15    28.69 →  30.22  (1.53 s)  Small worries pile up on the table
+S16    30.22 →  31.30  (1.08 s)  Maya lowers her hands from the table
+S17    31.30 →  33.65  (2.35 s)  The phone lies between Maya and the chair
+S18    33.65 →  36.00  (2.35 s)  Maya hesitates before typing
+S19    36.00 →  38.46  (2.46 s)  She types a short reply
+S20    38.46 →  40.40  (1.94 s)  The room stretches again
+S21    40.40 →  42.60  (2.20 s)  She clears the draft
+S22    42.60 →  44.78  (2.18 s)  She asks her friend to stay on the line
+S23    44.78 →  47.46  (2.69 s)  The message is sent
+S24    47.46 →  49.00  (1.54 s)  Waiting for an answer
+S25    49.00 →  50.70  (1.70 s)  Her friend answers on speaker
+S26    50.70 →  52.60  (1.90 s)  Across town, her friend sits down to eat
+S27    52.60 →  54.00  (1.40 s)  Leah takes a bite
+S28    54.00 →  56.04  (2.04 s)  The same chair, still empty
+S29    56.04 →  58.32  (2.28 s)  The apartment closes back around Maya
+S30    58.32 →  60.00  (1.68 s)  Maya can finally eat her dinner
+captions:
+    0.15–0.99   AT ELEVEN
+    0.99–1.73   FORTY-SEVEN,
+    1.73–2.90   MAYA'S APARTMENT
+    2.90–4.25   GREW A MILE.
+    4.25–5.06   SHE COULD
+    5.06–5.88   STILL SEE
+    5.88–7.15   THE EMPTY CHAIR.
+    7.15–8.27   IT JUST KEPT
+    8.27–10.05  GETTING FARTHER AWAY.
+   10.05–11.35  HER PHONE LIT UP.
+   11.35–12.71  THREE HUNDRED PEOPLE
+   12.71–13.43  COULD SEE
+   13.43–14.45  HER DINNER.
+   14.45–15.66  SHE COULDN'T THINK
+   15.66–16.69  OF ONE PERSON
+   16.69–18.15  TO EAT IT WITH.
+   18.15–19.39  THAT'S THE ACHE
+   19.39–20.43  OF LONELINESS.
+   20.43–21.83  YOU FEEL A GAP
+   21.83–23.49  BETWEEN THE CONNECTION
+   23.49–24.27  YOU HAVE
+   24.27–25.72  AND THE CONNECTION
+   25.72–26.75  YOU NEED.
+   26.75–27.73  WHEN THAT GAP
+   27.73–28.59  STICKS AROUND,
+   28.59–29.88  EVEN LITTLE STRESSES
+   29.88–31.25  CAN FEEL HEAVIER.
+   31.25–32.35  AND REACHING OUT
+   32.35–33.33  CAN FEEL LIKE
+   33.33–34.34  ONE MORE THING
+   34.34–35.95  YOU MIGHT GET WRONG.
+   35.95–36.99  MAYA TYPES,
+   36.99–37.84  I'M FINE.
+   37.84–38.75  THE ROOM
+   38.75–40.35  STRETCHES AGAIN.
+   40.35–41.26  THEN SHE
+   41.26–42.55  DELETES IT.
+   42.55–43.77  SHE SENDS,
+   43.77–45.44  CAN YOU STAY
+   45.44–47.11  ON THE PHONE
+   47.11–48.95  WHILE I EAT?
+   48.95–50.78  HER FRIEND SAYS,
+   50.78–52.17  ONLY IF I
+   52.17–53.95  CAN EAT TOO.
+   53.95–55.10  THE CHAIR
+   55.10–56.39  STAYS EMPTY.
+   56.39–57.46  THE ROOM
+   57.46–60.00  FEELS SMALLER.
+CHECK OK

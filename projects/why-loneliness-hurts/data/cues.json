@@ -1,0 +1,65 @@
+{
+ "duration": 60,
+ "cues": [
+  {
+   "t": 0.32,
+   "type": "pop",
+   "gain": 0.27
+  },
+  {
+   "t": 5.637,
+   "type": "pop",
+   "gain": 0.19
+  },
+  {
+   "t": 6.59,
+   "type": "thud",
+   "gain": 0.18
+  },
+  {
+   "t": 13.097,
+   "type": "slide",
+   "gain": 0.28
+  },
+  {
+   "t": 17.055,
+   "type": "sparkle",
+   "gain": 0.3
+  },
+  {
+   "t": 20.267,
+   "type": "tock",
+   "gain": 0.21
+  },
+  {
+   "t": 33.343,
+   "type": "heartbeat",
+   "gain": 0.23
+  },
+  {
+   "t": 38.129,
+   "type": "zip",
+   "gain": 0.15
+  },
+  {
+   "t": 43.206,
+   "type": "thud",
+   "gain": 0.13
+  },
+  {
+   "t": 45.299,
+   "type": "pop",
+   "gain": 0.36
+  },
+  {
+   "t": 55.826,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 58.044,
+   "type": "sparkle",
+   "gain": 0.42
+  }
+ ]
+}

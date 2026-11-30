@@ -1,0 +1,42 @@
+{
+  "title": "Why Loneliness Hurts",
+  "voice": "af_heart",
+  "speed": 0.87,
+  "lead": 0.24,
+  "outro": 0.95,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+    "https://www.cdc.gov/social-connectedness/risk-factors/",
+    "https://www.who.int/publications/i/item/978240112360/"
+  ],
+  "lines": [
+    {"text":"Maya's phone won't stop buzzing.","caps":"MAYA'S *PHONE | WON'T STOP *BUZZING."},
+    {"text":"So why does she feel so alone?","caps":"SO *WHY | DOES SHE *FEEL | SO *ALONE?"},
+    {"text":"Her group chat is full of jokes,","caps":"HER GROUP *CHAT | IS *FULL | OF *JOKES,"},
+    {"text":"but when dinner comes, she wishes someone were there.","caps":"BUT WHEN *DINNER | *COMES, SHE | *WISHES SOMEONE | WERE *THERE."},
+    {"text":"That gap between the connection you have","caps":"THAT *GAP | BETWEEN THE *CONNECTION | YOU *HAVE"},
+    {"text":"and the connection you need is loneliness.","caps":"AND THE *CONNECTION | YOU *NEED | IS *LONELINESS."},
+    {"text":"It can hit in a crowded room, too.","caps":"IT CAN *HIT | IN A *CROWDED | *ROOM, TOO."},
+    {"text":"About one in six people worldwide feel lonely.","caps":"ABOUT *ONE | IN *SIX | PEOPLE *WORLDWIDE | FEEL *LONELY."},
+    {"text":"When that feeling sticks around,","caps":"WHEN THAT *FEELING | STICKS *AROUND,"},
+    {"text":"it can get harder to cope with stress,","caps":"IT CAN *GET | *HARDER TO COPE | WITH *STRESS,"},
+    {"text":"especially when you feel like there's nobody to lean on.","caps":"*ESPECIALLY WHEN | YOU *FEEL LIKE | THERE'S *NOBODY | TO LEAN *ON."},
+    {"text":"Over time, loneliness is linked to a higher risk of depression,","caps":"OVER *TIME, | *LONELINESS IS | *LINKED TO A | HIGHER *RISK | OF *DEPRESSION,"},
+    {"text":"anxiety, and even heart disease.","caps":"*ANXIETY, AND | EVEN *HEART | *DISEASE."},
+    {"text":"And it can feed itself.","caps":"AND IT *CAN | FEED *ITSELF."},
+    {"text":"Maya types a message,","caps":"*MAYA TYPES | A *MESSAGE,"},
+    {"text":"then deletes it.","caps":"THEN *DELETES IT."},
+    {"text":"She worries she's bothering her friend.","caps":"SHE *WORRIES SHE'S | *BOTHERING HER FRIEND."},
+    {"text":"So the next night, the chair is empty again.","caps":"SO THE *NEXT | *NIGHT, THE | *CHAIR IS | *EMPTY AGAIN."},
+    {"text":"This time, she sends it anyway.","caps":"THIS *TIME, | SHE *SENDS IT | *ANYWAY."},
+    {"text":"Could we go for a walk tomorrow?","caps":"COULD WE *GO | FOR A *WALK | *TOMORROW?"},
+    {"text":"One walk won't fix everything.","caps":"ONE *WALK | WON'T FIX *EVERYTHING."},
+    {"text":"Some days, just asking is the hard part.","caps":"SOME *DAYS, JUST | *ASKING IS THE | *HARD PART."},
+    {"text":"But it gives them a place to start.","caps":"BUT IT *GIVES | THEM A *PLACE | TO *START."},
+    {"text":"The next buzz?","caps":"THE NEXT *BUZZ?"},
+    {"text":"It's her friend. I'll bring coffee.","caps":"IT'S HER *FRIEND. | I'LL BRING *COFFEE."}
+  ]
+}

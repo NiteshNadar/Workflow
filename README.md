@@ -64,4 +64,3 @@ Built on the cartoon-short-kit and github.com/mromidev/claude-animated-shorts (M
 9. **Captions**: `tools/captions.py` turns the word times into 1-2 word captions.
 10. **Finish**: ffmpeg joins the frames, adds a soft glow, burns in captions and mixes the sound.
 11. **One click**: the heavy steps run on your PC from a .bat file, not in the cloud.
-
